@@ -1,0 +1,23 @@
+# Minimal Light theme configuration
+remote_theme: yaoyao-liu/minimal-light
+
+title: Wenzhi Zhong | Applied Statistics
+position: M.Sc. Student in Applied Statistics
+affiliation: Zhejiang Gongshang University
+affiliation_link: https://www.zjgsu.edu.cn/
+email: wenzhiz40@gmail.com
+
+keywords: applied statistics, statistical learning, flow matching, generative models, optimal transport
+description: Academic homepage of Wenzhi Zhong, an Applied Statistics master's student at Zhejiang Gongshang University.
+canonical: https://wenzhiz40.github.io/
+
+github_link: https://github.com/wenzhiz40
+avatar: https://avatars.githubusercontent.com/u/152235896?v=4
+
+enable_footnote: false
+auto_dark_mode: true
+font: "Sans Serif"
+
+exclude:
+  - README.md
+  - LICENSE
